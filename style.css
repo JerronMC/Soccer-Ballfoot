@@ -1,0 +1,18 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%;background:#0d1117;color:#e6edf3;font:15px system-ui,sans-serif;overflow:hidden}
+.scr{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#app{align-items:stretch;flex-direction:column}#main{flex:1;overflow:auto;padding:12px}
+#nav{display:flex;gap:6px;overflow-x:auto;padding:8px;background:#161b22}#nav button{white-space:nowrap}
+button,input,select{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #30363d;background:#21262d;color:inherit;margin:3px 0}
+button{cursor:pointer;background:#238636;border:0}button.alt{background:#30363d}button.x{background:#da3633}input,select{width:100%}
+.card{background:#161b22;padding:20px;border-radius:14px;width:min(360px,92vw);display:flex;flex-direction:column;gap:4px}.row{display:flex;gap:6px}.row>*{flex:1}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.it{background:#161b22;padding:10px;border-radius:10px}
+.dim{color:#8b949e;font-size:13px}table{width:100%;border-collapse:collapse}td,th{padding:6px;text-align:left;border-bottom:1px solid #21262d}
+#cl{height:50vh;overflow:auto;background:#161b22;padding:8px;border-radius:10px;margin-bottom:6px}#cl pre{background:#010409;padding:8px;border-radius:6px;overflow:auto;position:relative}
+.m{color:#58a6ff;background:#1f3a5f;border-radius:4px;padding:0 3px}
+#toast{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9;display:flex;flex-direction:column;gap:6px}#toast div{background:#1f6feb;padding:8px 14px;border-radius:8px}
+#ann{position:fixed;top:0;left:0;right:0;z-index:8;background:#bf8700;padding:10px;text-align:center;font-weight:700}
+#game{position:fixed;inset:0;background:#000;touch-action:none}#cv{width:100%;height:100%;display:block}
+#hud{position:absolute;top:8px;left:0;right:0;text-align:center;font-size:22px;font-weight:800;text-shadow:0 2px 4px #000;pointer-events:none}#hud button{pointer-events:auto}
+#joy{position:absolute;left:24px;bottom:24px;width:120px;height:120px;border-radius:50%;background:#fff3;display:none}#joy i{position:absolute;left:40px;top:40px;width:40px;height:40px;border-radius:50%;background:#fffa}
+#btns{position:absolute;right:16px;bottom:24px;display:flex;flex-direction:column;gap:8px}#btns button{width:84px;height:54px;opacity:.9}.touch #joy{display:block}
+[hidden]{display:none!important}
